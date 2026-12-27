@@ -10,10 +10,10 @@ I work on both sides of building software: **product direction** and the **deliv
 
 I'm a Product Manager and Project Manager in Dhaka. Right now I'm on a connected health platform for doctors and patients. Before that, about two and a half years delivering banking, remittance and AI automation software, including banking solutions with **325,000+ active users**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hasib--shohag.github.io-1f6feb?style=flat-square)](https://hasib-shohag.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-hasibcuetmie.github.io-1f6feb?style=flat-square)](https://hasibcuetmie.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hasibcuetmie-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasibcuetmie/)
 [![Email](https://img.shields.io/badge/Email-hasibcuetmie.pm%40gmail.com-444?style=flat-square&logo=gmail&logoColor=white)](mailto:hasibcuetmie.pm@gmail.com)
-[![Download resume](https://img.shields.io/badge/Download-resume%20PDF-2da44e?style=flat-square)](https://github.com/Hasib-shohag/Resume/raw/main/CV_Md_Hasibul_Hossain.pdf)
+[![Download resume](https://img.shields.io/badge/Download-resume%20PDF-2da44e?style=flat-square)](https://github.com/hasibcuetmie/Resume/raw/main/CV_Md_Hasibul_Hossain.pdf)
 
 ## 🎯 What I'm focused on now
 
@@ -33,19 +33,19 @@ Clients are not named. Each project links to its write-up on my portfolio.
 
 | Project | Role | What happened |
 |---|---|---|
-| [Digital Banking Platform](https://hasib-shohag.github.io/work-digital-banking-platform) (2024 to 2026) | Project Manager | One platform with a retail channel, a corporate channel and loan management. The retail channel is live and has replaced the legacy app. The corporate channel was ready for go-live, waiting only on hardware. |
-| [Credit-Based E-Commerce & Microfinance Platform](https://hasib-shohag.github.io/work-credit-based-e-commerce-microfinance-platform) (2024 to 2025) | Project Manager | Loan features went into production in Sep 2024. The instalment (BNPL) module reached production in Aug 2025, and the savings and investment feature also went live. |
-| [Ride-Share Driver Analytics & Finance Platform](https://hasib-shohag.github.io/work-ride-share-driver-analytics-finance-platform) (2025) | Project Manager | Phase 1 shipped the driver dashboard, performance analytics, login and sign-up, plus the groundwork for the recommendation engine. For phase 2, the loan, eKYC and subscription modules were written up with acceptance criteria. |
-| [Health Ecosystem Platform](https://hasib-shohag.github.io/work-health-ecosystem-platform) (2026) | Product Manager | Drafted the product vision, set the telemedicine and appointment roadmaps with the delivery teams, and named the main risk of each module. |
-| [Cross-Border Remittance & Multi-Currency Wallets](https://hasib-shohag.github.io/work-cross-border-remittance-multi-currency-wallets) (2026) | Project Manager | Onboarding spans multiple countries and base currencies, designed for users who live between two countries. |
-| [Cross-Border Payout Hub](https://hasib-shohag.github.io/work-cross-border-payout-hub) (2026) | Project Manager | The scope baseline is frozen and the project is approved with a team and a plan. It is now in design and build. |
-| [Bank Internal Audit & Compliance Platform](https://hasib-shohag.github.io/work-bank-internal-audit-compliance-platform) (2026) | Project Manager | Backs a yearly risk-based plan of 120+ audits across 100+ branches and substantially cuts manual audit-tracking effort. |
-| [AI Recruitment Automation](https://hasib-shohag.github.io/work-ai-recruitment-automation) (2025) | Project Manager | Hiring decisions came 30% faster, and the HR workload fell by 40 to 50%. |
-| [AML/CFT Transaction Monitoring Product Definition](https://hasib-shohag.github.io/work-aml-cft-transaction-monitoring-product-definition) (2024) | Product Definition | For a transaction monitoring product, I wrote the AML/CFT feature catalogue, the list of permissions and the matrix for grading customer risk. |
-| [Saastho: Doctor Appointment Platform](https://hasib-shohag.github.io/work-saastho-doctor-appointment-platform) (2019 to 2020) | Founder | I founded the company and led the definition and building of the product, working with a team. |
-| [Project Management SaaS Platform](https://hasib-shohag.github.io/work-project-management-saas-platform) (2023 to 2024) | Product Manager | Development team productivity and sprint delivery rates both went up. |
+| [Digital Banking Platform](https://hasibcuetmie.github.io/work-digital-banking-platform) (2024 to 2026) | Project Manager | One platform with a retail channel, a corporate channel and loan management. The retail channel is live and has replaced the legacy app. The corporate channel was ready for go-live, waiting only on hardware. |
+| [Credit-Based E-Commerce & Microfinance Platform](https://hasibcuetmie.github.io/work-credit-based-e-commerce-microfinance-platform) (2024 to 2025) | Project Manager | Loan features went into production in Sep 2024. The instalment (BNPL) module reached production in Aug 2025, and the savings and investment feature also went live. |
+| [Ride-Share Driver Analytics & Finance Platform](https://hasibcuetmie.github.io/work-ride-share-driver-analytics-finance-platform) (2025) | Project Manager | Phase 1 shipped the driver dashboard, performance analytics, login and sign-up, plus the groundwork for the recommendation engine. For phase 2, the loan, eKYC and subscription modules were written up with acceptance criteria. |
+| [Health Ecosystem Platform](https://hasibcuetmie.github.io/work-health-ecosystem-platform) (2026) | Product Manager | Drafted the product vision, set the telemedicine and appointment roadmaps with the delivery teams, and named the main risk of each module. |
+| [Cross-Border Remittance & Multi-Currency Wallets](https://hasibcuetmie.github.io/work-cross-border-remittance-multi-currency-wallets) (2026) | Project Manager | Onboarding spans multiple countries and base currencies, designed for users who live between two countries. |
+| [Cross-Border Payout Hub](https://hasibcuetmie.github.io/work-cross-border-payout-hub) (2026) | Project Manager | The scope baseline is frozen and the project is approved with a team and a plan. It is now in design and build. |
+| [Bank Internal Audit & Compliance Platform](https://hasibcuetmie.github.io/work-bank-internal-audit-compliance-platform) (2026) | Project Manager | Backs a yearly risk-based plan of 120+ audits across 100+ branches and substantially cuts manual audit-tracking effort. |
+| [AI Recruitment Automation](https://hasibcuetmie.github.io/work-ai-recruitment-automation) (2025) | Project Manager | Hiring decisions came 30% faster, and the HR workload fell by 40 to 50%. |
+| [AML/CFT Transaction Monitoring Product Definition](https://hasibcuetmie.github.io/work-aml-cft-transaction-monitoring-product-definition) (2024) | Product Definition | For a transaction monitoring product, I wrote the AML/CFT feature catalogue, the list of permissions and the matrix for grading customer risk. |
+| [Saastho: Doctor Appointment Platform](https://hasibcuetmie.github.io/work-saastho-doctor-appointment-platform) (2019 to 2020) | Founder | I founded the company and led the definition and building of the product, working with a team. |
+| [Project Management SaaS Platform](https://hasibcuetmie.github.io/work-project-management-saas-platform) (2023 to 2024) | Product Manager | Development team productivity and sprint delivery rates both went up. |
 
-All eleven are on the [portfolio](https://hasib-shohag.github.io/).
+All eleven are on the [portfolio](https://hasibcuetmie.github.io/).
 
 ## 🧭 How I work
 
@@ -71,8 +71,8 @@ Recent LinkedIn posts:
 
 If you would like to talk about product and project management work in fintech, healthtech and AI, send me a message.
 
-- Resume: [Download resume (PDF)](https://github.com/Hasib-shohag/Resume/raw/main/CV_Md_Hasibul_Hossain.pdf)
-- Portfolio: [hasib-shohag.github.io](https://hasib-shohag.github.io/)
+- Resume: [Download resume (PDF)](https://github.com/hasibcuetmie/Resume/raw/main/CV_Md_Hasibul_Hossain.pdf)
+- Portfolio: [hasibcuetmie.github.io](https://hasibcuetmie.github.io/)
 - LinkedIn: [hasibcuetmie](https://www.linkedin.com/in/hasibcuetmie/)
 - Email: [hasibcuetmie.pm@gmail.com](mailto:hasibcuetmie.pm@gmail.com)
 
