@@ -2,7 +2,7 @@
 
 **Product Manager | Project Manager** · Dhaka, Bangladesh
 
-Product Manager at Celloscope since Nov 2026, working on a connected health platform for doctors and patients. Before that, about two and a half years as a Project Manager at Brain Station 23, delivering banking, remittance and AI automation software, including banking solutions with 325,000+ active users. I work on both sides of building software: product management (direction, requirements, roadmaps) and project management (delivery systems, release gates, reporting), with AI used as part of the work and checked against its source.
+Currently working on a connected health platform for doctors and patients. Before that, about two and a half years as a Project Manager at Brain Station 23, delivering banking, remittance and AI automation software, including banking solutions with 325,000+ active users. I work on both sides of building software: product management (direction, requirements, roadmaps) and project management (delivery systems, release gates, reporting), with AI used as part of the work and checked against its source.
 
 | 373 of 443 | 325,000+ | Nov 2026 |
 |---|---|---|
