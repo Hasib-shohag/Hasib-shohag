@@ -6,9 +6,9 @@ Currently working on a connected health platform for doctors and patients. Befor
 
 | 373 of 443 | 325,000+ | Nov 2026 |
 |---|---|---|
-| RFP items live and UAT-signed off on the retail banking platform (Sep 2026) | active users across three banking solutions I worked on at Brain Station 23 | joined Celloscope as Product Manager |
+| RFP items live and UAT-signed off on the retail banking platform (Sep 2026) | active users across three banking solutions I worked on at Brain Station 23 | started working as a Product Manager |
 
-**Now:** Product Manager at Celloscope (since Nov 2026). I shape product direction for a health ecosystem platform meant to give doctors a practical first step onto a connected platform and patients a health record they can carry. I define requirements and roadmaps with the delivery teams, run delivery for three product teams, and also cover Scrum Master and project management work.
+**Now:** I shape product direction for a health ecosystem platform meant to give doctors a practical first step onto a connected platform and patients a health record they can carry. I define requirements and roadmaps with the delivery teams, run delivery for three product teams, and also cover Scrum Master and project management work.
 
 **Before:** Project Manager at Brain Station 23 PLC (Apr 2024 – Oct 2026), then Product Manager at TS4U LLC (Jan 2023 – Apr 2024).
 
