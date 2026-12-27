@@ -1,4 +1,4 @@
-﻿<picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
   <img alt="Md Hasibul Hossain, Product Manager and Project Manager, Dhaka" src="assets/banner-light.svg" width="100%">
@@ -13,7 +13,6 @@ I'm a Product Manager and Project Manager in Dhaka. Right now I'm on a connected
 [![Portfolio](https://img.shields.io/badge/Portfolio-hasibcuetmie.github.io-1f6feb?style=flat-square)](https://hasibcuetmie.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hasibcuetmie-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasibcuetmie/)
 [![Email](https://img.shields.io/badge/Email-hasibcuetmie.pm%40gmail.com-444?style=flat-square&logo=gmail&logoColor=white)](mailto:hasibcuetmie.pm@gmail.com)
-[![Download resume](https://img.shields.io/badge/Download-resume%20PDF-2da44e?style=flat-square)](https://github.com/hasibcuetmie/Resume/raw/main/CV_Md_Hasibul_Hossain.pdf)
 
 ## 🎯 What I'm focused on now
 
@@ -71,7 +70,6 @@ Recent LinkedIn posts:
 
 If you would like to talk about product and project management work in fintech, healthtech and AI, send me a message.
 
-- Resume: [Download resume (PDF)](https://github.com/hasibcuetmie/Resume/raw/main/CV_Md_Hasibul_Hossain.pdf)
 - Portfolio: [hasibcuetmie.github.io](https://hasibcuetmie.github.io/)
 - LinkedIn: [hasibcuetmie](https://www.linkedin.com/in/hasibcuetmie/)
 - Email: [hasibcuetmie.pm@gmail.com](mailto:hasibcuetmie.pm@gmail.com)
